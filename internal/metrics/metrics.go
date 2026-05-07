@@ -53,7 +53,7 @@ func Init(environment string) error {
 	otel.SetMeterProvider(provider)
 
 	// Get a meter
-	meter := provider.Meter("github.com/storacha/etracker")
+	meter := provider.Meter("github.com/fil-forge/etracker")
 
 	// Create counters
 	TrackedBatchesPerNode, err = meter.Int64Counter(
