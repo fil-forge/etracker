@@ -6,14 +6,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/storacha/go-libstoracha/testutil"
-	"github.com/storacha/go-ucanto/did"
+	"github.com/fil-forge/go-libstoracha/testutil"
+	"github.com/fil-forge/go-ucanto/did"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/storacha/etracker/internal/db/consumer"
-	"github.com/storacha/etracker/internal/db/customer"
-	"github.com/storacha/etracker/internal/db/spacestats"
+	"github.com/fil-forge/etracker/internal/db/consumer"
+	"github.com/fil-forge/etracker/internal/db/customer"
+	"github.com/fil-forge/etracker/internal/db/spacestats"
 )
 
 // Mock implementations for database tables

@@ -4,7 +4,7 @@ help: ## Show this help
 
 VERSION=$(shell awk -F'"' '/"version":/ {print $$4}' version.json)
 DATE=$(shell date -u -Iseconds)
-GOFLAGS=-ldflags="-X github.com/storacha/etracker/internal/build.version=$(VERSION) -X github.com/storacha/etracker/internal/build.Date=$(DATE) -X github.com/storacha/etracker/internal/build.BuiltBy=make"
+GOFLAGS=-ldflags="-X github.com/fil-forge/etracker/internal/build.version=$(VERSION) -X github.com/fil-forge/etracker/internal/build.Date=$(DATE) -X github.com/fil-forge/etracker/internal/build.BuiltBy=make"
 TAGS?=
 
 .PHONY: all build etracker test clean preview-admin
@@ -14,14 +14,14 @@ all: build ## Make all targets
 build: etracker client ## Build service and client binaries
 
 etracker: ## Build the service binary
-	go build $(GOFLAGS) $(TAGS) -o ./etracker github.com/storacha/etracker/cmd/etracker
+	go build $(GOFLAGS) $(TAGS) -o ./etracker github.com/fil-forge/etracker/cmd/etracker
 
 client: ## Build the client binary
-	go build $(GOFLAGS) $(TAGS) -o ./client github.com/storacha/etracker/cmd/client
+	go build $(GOFLAGS) $(TAGS) -o ./client github.com/fil-forge/etracker/cmd/client
 
 preview-admin: ## Launch admin dashboard preview server with mock data
 	@echo "Starting admin dashboard preview server..."
-	go run github.com/storacha/etracker/cmd/preview-admin
+	go run github.com/fil-forge/etracker/cmd/preview-admin
 
 test: ## Run tests
 	go test -v ./...

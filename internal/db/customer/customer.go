@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/storacha/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/did"
 )
 
 var ErrNotFound = errors.New("customer not found")

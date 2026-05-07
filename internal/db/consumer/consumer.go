@@ -3,7 +3,7 @@ package consumer
 import (
 	"context"
 
-	"github.com/storacha/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/did"
 )
 
 type Consumer struct {

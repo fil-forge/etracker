@@ -5,10 +5,10 @@ import (
 	"errors"
 	"time"
 
-	capegress "github.com/storacha/go-libstoracha/capabilities/space/egress"
-	"github.com/storacha/go-ucanto/core/receipt"
-	"github.com/storacha/go-ucanto/did"
-	"github.com/storacha/go-ucanto/ucan"
+	capegress "github.com/fil-forge/go-libstoracha/capabilities/space/egress"
+	"github.com/fil-forge/go-ucanto/core/receipt"
+	"github.com/fil-forge/go-ucanto/did"
+	"github.com/fil-forge/go-ucanto/ucan"
 )
 
 type ConsolidatedRecord struct {
